@@ -1,0 +1,1 @@
+Reads pairs of JSON feed snapshots from a CSV stream and outputs field-level differences as a plain Markdown table without ANSI escape codes.
